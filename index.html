@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07130f">
+  <meta name="referrer" content="no-referrer">
+  <title>مركز الحارث للتدريب | Cyber Security</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="description" content="نموذج تسجيل تفاعلي لدورات الأمن السيبراني بمركز الحارث للتدريب">
+  <link rel="icon" href="kali-logo.svg" type="image/svg+xml">
+  <script src="https://unpkg.com/lucide@0.468.0" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body>
+  <div class="matrix-glow"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark"><img src="logo.webp" alt="شعار مركز الحارث"></span><span>مركز الحارث للتدريب<small>AL HARITH TRAINING CENTER</small></span></a>
+    <div class="top-code"><span class="online-dot"></span> SYSTEM ONLINE <span class="slash">//</span> 2026</div>
+    <div class="site-tools"><button type="button" id="themeToggle" class="tool-btn">☼ الوضع</button><button type="button" id="languageToggle" class="tool-btn">EN</button></div>
+    <div class="dev-header-actions"><button class="dev-mini" id="developerOpen" title="حول المطور"><img src="developer-avatar.svg" alt="Avatar Magellan"><span>المطور / Magellan</span></button><a class="dev-head-link" href="mailto:space0toon@gmail.com" title="البريد الإلكتروني"><i data-lucide="mail"></i></a><a class="dev-head-link" href="https://wa.me/249923915072" target="_blank" rel="noopener" title="واتساب المطور"><i data-lucide="message-circle"></i></a></div>
+  </header>
+
+  <div class="welcome-screen" id="welcomeScreen"><div class="welcome-card"><div class="welcome-logo"><img src="kali-logo.svg" alt="Kali Linux logo"></div><div class="micro">ALHARITH CYBER TRAINING / BOOT SEQUENCE</div><h1>مرحباً بك في <em>مركز الحارث</em></h1><p>ابدأ رحلتك في الأمن السيبراني من خلال دورات مستقلة، تدريب عملي، وتجربة تسجيل بطابع الطرفية.</p><div class="boot-lines"><p><span>[ OK ]</span> Secure interface initialized</p><p><span>[ OK ]</span> Enrollment module ready</p><p><span>[ OK ]</span> Waiting for trainee input</p></div><button id="installPwaBtn" class="btn-secondary" hidden>تثبيت التطبيق <i data-lucide="download"></i></button><button id="startRegistration" class="btn-primary">ابدأ التسجيل <i data-lucide="terminal"></i></button><small>هذا نموذج تسجيل مبدئي وليس الموقع الرسمي للمركز.</small></div></div>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="terminal-cursor">▌</span> <span>LEARN. BUILD. DEFEND.</span></div>
+        <h1><span class="terminal-prompt">root@alharith:~$</span><br>ابدأ رحلتك في<br><em>الأمن السيبراني</em></h1>
+        <p>مسارات تدريب عملية في الأمن السيبراني واختبار الاختراق الأخلاقي.</p>
+        <div class="hero-tags"><span><i data-lucide="terminal"></i> Ethical Hacking</span><span><i data-lucide="lock"></i> Cyber Defense</span><span><i data-lucide="code-2"></i> Hands-on Skills</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orb"><div class="orb-inner"><i data-lucide="shield"></i><span>ACCESS<br>GRANTED</span></div></div>
+        <div class="floating-code code-a">root@academy:~$ <b>learn --secure</b></div>
+        <div class="floating-code code-b">01001000 01000001 01000011 01001011</div>
+        <div class="scan-line"></div>
+      </div>
+    </section>
+
+    <section class="register-shell" id="registration">
+      <div class="section-heading"><div><span class="micro">ENROLLMENT PROTOCOL / 01</span><h2>نموذج التسجيل الذكي</h2></div><span class="secure-label"><i data-lucide="shield-check"></i> FORM SECURE</span></div>
+      <div class="site-disclaimer"><i data-lucide="info"></i><span><b>تنبيه:</b> هذه الصفحة نموذج تسجيل للدورات التدريبية الثلاث فقط، وليست الموقع الرسمي لمركز الحارث.</span></div>
+      <div class="progress-wrap">
+        <div class="progress-meta"><span id="progressLabel">الخطوة 1 من 4 — اختيار المسار</span><b id="progressPercent">25%</b></div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <div class="steps">
+          <span class="step active"><b>01</b> الدورة</span><span class="step"><b>02</b> البيانات</span><span class="step"><b>03</b> الجدول</span><span class="step"><b>04</b> الدفع والإرسال</span>
+        </div>
+      </div>
+
+      <form id="enrollForm">
+        <section class="wizard-panel active" data-step="0">
+          <div class="panel-title"><span class="panel-icon"><i data-lucide="graduation-cap"></i></span><div><h3>اختر دورة تدريبية واحدة</h3></div></div>
+          <div class="course-grid">
+            <label class="course-card"><input type="radio" name="course" value="beginner" required><span class="course-check"><i data-lucide="check"></i></span><span class="course-icon"><i data-lucide="laptop"></i></span><span class="course-title">المستوى المبتدئ</span><span class="course-desc">هاردوير، سوفت وير، أنظمة تشغيل ومبادئ البرمجة.</span><span class="course-meta">3 أشهر <b>400,000 ج.س</b></span><span class="course-learn"><b>ستتعلم:</b> أساسيات الحاسوب، مكونات الجهاز، أنظمة التشغيل، مبادئ البرمجة والتعامل مع بيئة Linux.</span></label>
+            <label class="course-card"><input type="radio" name="course" value="intermediate"><span class="course-check"><i data-lucide="check"></i></span><span class="course-icon"><i data-lucide="shield"></i></span><span class="course-title">المستوى المتوسط</span><span class="course-desc">مفاهيم الأمن السيبراني، الشبكات، الحماية والمخاطر.</span><span class="course-meta">3 أشهر <b>400,000 ج.س</b></span><span class="course-learn"><b>ستتعلم:</b> أساسيات الشبكات، مفاهيم الأمن السيبراني، إدارة المخاطر، حماية الأنظمة ومبادئ الاستجابة للحوادث.</span></label>
+            <label class="course-card"><input type="radio" name="course" value="advanced"><span class="course-check"><i data-lucide="bug"></i></span><span class="course-title">المستوى المتقدم</span><span class="course-desc">تخصص عملي في اختبار الاختراق الأخلاقي ومختبرات آمنة.</span><span class="course-meta">3 أشهر <b>400,000 ج.س</b></span><span class="course-learn"><b>ستتعلم:</b> منهجية اختبار الاختراق الأخلاقي، الاستطلاع، تقييم الثغرات، تقارير الاختبار والتدرب في مختبرات قانونية آمنة.</span></label>
+            <label class="course-card full-course-card"><input type="radio" name="course" value="full"><span class="course-check"><i data-lucide="check"></i></span><span class="full-course-badge">COMPLETE PATH</span><span class="course-icon"><i data-lucide="layers"></i></span><span class="course-title">المسار الكامل — الدورات الثلاث</span><span class="course-desc">برنامج متكامل يبدأ من الأساسيات، ثم الأمن السيبراني، وينتهي بالتخصص العملي في اختبار الاختراق.</span><span class="course-meta">9 أشهر <b>1,200,000 ج.س*</b></span><span class="course-learn"><b>يشمل:</b> المستوى المبتدئ + المستوى المتوسط + المستوى المتقدم، ثم اختيار تخصص واحد من مسارات اختبار الاختراق التسعة.</span><small class="bundle-note">* مجموع أسعار الدورات الثلاث الحالية؛ سعر الباقة النهائي وأي عرض خاص يعتمدهما المركز.</small></label>
+
+          </div>
+          <section class="specialization-panel" id="specializationPanel" hidden>
+            <div class="specialization-heading"><span class="roadmap-kicker">PENETRATION TESTING / SPECIALIZATION</span><h3>اختر تخصصك في مسارات الهجوم</h3><p>بعد اختيار المسار الكامل، حدد مجالاً واحداً للتركيز عليه. تظهر المسارات كخارطة طريق تعليمية، ويكون التدريب والاختبار داخل بيئات تملك تصريحاً باستخدامها فقط.</p></div>
+            <div class="roadmap-track" role="radiogroup" aria-label="مسارات تخصص اختبار الاختراق">
+              <label class="roadmap-node"><input type="radio" name="specialization" value="اختبار اختراق تطبيقات الويب"><span class="node-marker">01</span><span class="node-content"><b>اختبار اختراق تطبيقات الويب</b><small>Web Application Pentesting</small><em>واجهات الويب، الجلسات، المصادقة، منطق التطبيق واختبار واجهات API.</em></span></label>
+              <label class="roadmap-node"><input type="radio" name="specialization" value="اختبار اختراق تطبيقات الموبايل"><span class="node-marker">02</span><span class="node-content"><b>اختبار اختراق تطبيقات الموبايل</b><small>Mobile Application Pentesting</small><em>تطبيقات Android وiOS، التخزين المحلي، الاتصالات وأمان التطبيق.</em></span></label>
+              <label class="roadmap-node"><input type="radio" name="specialization" value="اختبار اختراق أنظمة التشغيل"><span class="node-marker">03</span><span class="node-content"><b>اختبار اختراق أنظمة التشغيل</b><small>Operating Systems Pentesting</small><em>إعدادات الأنظمة، الصلاحيات، الخدمات وتقوية الأنظمة.</em></span></label>
+              <label class="roadmap-node"><input type="radio" name="specialization" value="اختبار اختراق الشبكات"><span class="node-marker">04</span><span class="node-content"><b>اختبار اختراق الشبكات</b><small>Network Pentesting</small><em>بنية الشبكات، تقسيمها، خدماتها وتقييم ضوابط الحماية.</em></span></label>
+              <label class="roadmap-node"><input type="radio" name="specialization" value="اختبار اختراق الهاردوير"><span class="node-marker">05</span><span class="node-content"><b>اختبار اختراق الهاردوير</b><small>Hardware Security Testing</small><em>واجهات الأجهزة، المنافذ، أمن المكونات وتحليل الأجهزة المصرح بها.</em></span></label>
+              <label class="roadmap-node"><input type="radio" name="specialization" value="اختبار اختراق إنترنت الأشياء"><span class="node-marker">06</span><span class="node-content"><b>اختبار اختراق إنترنت الأشياء</b><small>IoT Pentesting</small><em>أجهزة IoT، بروتوكولات الاتصال، تحديثات البرامج وأمن الجهاز.</em></span></label>
+              <label class="roadmap-node"><input type="radio" name="specialization" value="اختبار اختراق الذكاء الاصطناعي"><span class="node-marker">07</span><span class="node-content"><b>اختبار اختراق أنظمة الذكاء الاصطناعي</b><small>AI / LLM Security Testing</small><em>سلامة المدخلات والمخرجات، حماية البيانات وتقييم مخاطر نماذج الذكاء الاصطناعي.</em></span></label>
+              <label class="roadmap-node"><input type="radio" name="specialization" value="اختبار اختراق الكلاود والأنظمة السحابية"><span class="node-marker">08</span><span class="node-content"><b>اختبار اختراق الكلاود والأنظمة السحابية</b><small>Cloud Security Testing</small><em>الهوية والصلاحيات، إعدادات الخدمات السحابية وأمن البنية.</em></span></label>
+              <label class="roadmap-node"><input type="radio" name="specialization" value="اختبار اختراق أنظمة SCADA"><span class="node-marker">09</span><span class="node-content"><b>اختبار اختراق أنظمة SCADA</b><small>ICS / SCADA Security</small><em>أمن أنظمة التحكم الصناعي، الفصل الشبكي وتقييم المخاطر في بيئات محاكاة آمنة.</em></span></label>
+            </div>
+            <p class="roadmap-safety"><i data-lucide="shield-check"></i> جميع التطبيقات العملية محصورة في مختبرات تدريبية أو أنظمة لديك تصريح صريح باختبارها.</p>
+          </section>
+          <div class="discount-area"><h4><i data-lucide="ticket-percent"></i> كود التخفيض</h4>
+            <div class="discount-entry"><input id="discountCode" inputmode="numeric" pattern="[0-9]*" maxlength="20" placeholder="أدخل كود التخفيض الذي أرسله لك المركز"><button type="button" id="applyDiscount" class="discount-btn">تفعيل الكود</button></div>
+            <div class="discount-note" id="discountNote">الكود يعرض خصماً مبدئياً فقط؛ لا يمكن التحقق منه بأمان دون خادم، وتعتمد القيمة النهائية بعد مراجعة إدارة المركز.</div>
+          </div><div class="price-box"><span>إجمالي الدورة المختارة</span><div><del id="oldPrice"></del> <strong id="priceValue">اختر البرنامج</strong></div><small id="priceHint">السعر المعروض بالجنيه السوداني؛ السعر النهائي والخصم يعتمدهما المركز.</small></div>
+        </section>
+
+        <section class="wizard-panel" data-step="1">
+          <div class="panel-title"><span class="panel-icon"><i data-lucide="user-round"></i></span><div><h3>المعلومات الشخصية</h3></div></div>
+          <div class="terminal-interview" id="terminalInterview"><div class="terminal-screen"><div class="terminal-bar"><span></span><span></span><span></span><b>ALHARITH / USER-INPUT TERMINAL</b></div><div class="terminal-log" id="terminalLog"><p><span class="prompt">root@alharith:~$</span> init enrollment --interactive</p><p class="system-line">تم تشغيل جلسة التسجيل التفاعلية. سأطرح عليك سؤالاً واحداً في كل مرة.</p></div><div class="terminal-question" id="terminalQuestion"><label id="questionLabel" for="terminalAnswer">السؤال الأول</label><div id="answerControl"></div><div class="terminal-answer-actions"><button type="button" class="btn-primary" id="answerNext">إدخال <i data-lucide="corner-down-left"></i></button><button type="button" class="btn-secondary" id="answerBack" disabled>السؤال السابق</button></div><div class="terminal-counter" id="terminalCounter">INPUT 01 / 15</div></div></div></div>
+          <div class="form-grid legacy-data">
+            <label>الاسم الكامل بالعربية *<input name="arabicName" placeholder="الاسم كما يظهر في الهوية"></label>
+            <label>Full name in English *<input name="englishName" dir="ltr" placeholder="Full name as on certificate"></label>
+            <label>البريد الإلكتروني *<input name="email" type="email" dir="ltr" placeholder="name@example.com"></label>
+            <label>رقم الهاتف / واتساب *<input name="phone" type="tel" dir="ltr" placeholder="+249..."></label>
+            <label>العمر *<input name="age" type="number" min="14" max="100" placeholder="العمر"></label>
+            <label>المدينة / المنطقة *<input name="city" placeholder="مثال: أم درمان"></label>
+            <label>المؤهل الدراسي *<select name="education"><option value="">اختر المؤهل</option><option>أساس</option><option>ثانوي</option><option>دبلوم</option><option>بكالوريوس</option><option>ماجستير</option><option>دكتوراه</option><option>أخرى</option></select></label>
+            <label>التخصص الدراسي<input name="major" placeholder="إن وجد"></label>
+            <label class="wide">خبرتك الحالية في التقنية والأمن السيبراني *<select name="experience"><option value="">اختر مستوى خبرتك</option><option>لا توجد خبرة — أبدأ من الصفر</option><option>معرفة بسيطة بالحاسوب</option><option>خبرة في البرمجة أو الشبكات</option><option>خبرة في الأمن السيبراني</option><option>خبرة عملية وأبحث عن تطوير مهاراتي</option></select></label>
+            <label class="wide">ما هدفك من الكورس؟<textarea name="goal" rows="3" placeholder="اكتب هدفك أو المجال الذي ترغب في التخصص فيه..."></textarea></label>
+          </div>
+        </section>
+
+        <section class="wizard-panel" data-step="2">
+          <div class="panel-title"><span class="panel-icon"><i data-lucide="calendar-clock"></i></span><div><h3>مراجعة الجدول وطريقة الدراسة</h3><p>تم إدخال هذه البيانات في المقابلة التفاعلية. يمكنك الرجوع للخطوة السابقة لتعديل إجاباتك.</p></div></div><div class="schedule-review" id="scheduleReview"></div>
+          <div class="mode-grid"><label class="mode-card"><input type="radio" name="mode" value="حضوري"><i data-lucide="map-pin"></i><b>حضوري</b><small>التدريب في مقر المركز</small></label><label class="mode-card"><input type="radio" name="mode" value="أونلاين"><i data-lucide="monitor-play"></i><b>أونلاين</b><small>التدريب عبر الإنترنت</small></label></div>
+          <div class="form-grid schedule-grid">
+            <label>وقت الدراسة المفضل (بالساعات) *<select name="time"><option value="">حدد الفترة</option><option>08:00 صباحاً – 10:00 صباحاً</option><option>10:00 صباحاً – 12:00 ظهراً</option><option>12:00 ظهراً – 02:00 مساءً</option><option>02:00 مساءً – 04:00 مساءً</option><option>04:00 مساءً – 06:00 مساءً</option><option>06:00 مساءً – 08:00 مساءً</option><option>08:00 مساءً – 10:00 مساءً</option><option>مرن — أفضّل التنسيق معي</option></select></label>
+            <label>عدد الساعات في المحاضرة *<select name="sessionLength"><option value="">اختر المدة</option><option>ساعة واحدة</option><option>ساعة ونصف</option><option>ساعتان</option><option>3 ساعات</option><option>مرن حسب الجدول</option></select></label>
+          </div>
+          <div class="days-block"><h4>حدد أيام الدراسة المناسبة لك (من السبت إلى الجمعة) *</h4><p>يمكنك اختيار أكثر من يوم.</p><div class="days-grid">
+            <label><input type="checkbox" name="days" value="السبت"><span>السبت</span></label><label><input type="checkbox" name="days" value="الأحد"><span>الأحد</span></label><label><input type="checkbox" name="days" value="الإثنين"><span>الإثنين</span></label><label><input type="checkbox" name="days" value="الثلاثاء"><span>الثلاثاء</span></label><label><input type="checkbox" name="days" value="الأربعاء"><span>الأربعاء</span></label><label><input type="checkbox" name="days" value="الخميس"><span>الخميس</span></label><label><input type="checkbox" name="days" value="الجمعة"><span>الجمعة</span></label>
+          </div></div>
+          <label class="wide extra-label">تفاصيل أو ملاحظات عن جدولك<textarea name="scheduleNotes" rows="2" placeholder="أي ظروف أو أوقات إضافية ترغب في توضيحها..."></textarea></label>
+        </section>
+
+        <section class="wizard-panel" data-step="3">
+          <div class="panel-title"><span class="panel-icon"><i data-lucide="wallet-cards"></i></span><div><h3>ملخص التسجيل ووسيلة الدفع</h3></div></div>
+          <div class="checkout-summary" id="checkoutSummary"></div>
+          <div class="final-terminal">
+            <div class="final-terminal-head"><span class="online-dot"></span> root@alharith:~$ review --registration</div>
+            <p>راجع معلوماتك وطريقة الدفع قبل إرسال الطلب. لن يتم إرسال أي شيء تلقائياً.</p>
+            <div class="final-actions"><button type="button" class="btn-secondary" id="copySummaryBtn"><i data-lucide="copy"></i> نسخ ملخص التسجيل</button><span id="copyStatus" aria-live="polite"></span></div>
+          </div>
+          <div class="payment-methods"><h4>اختر العملة وطريقة الدفع *</h4>
+          <div class="currency-select"><label><input type="radio" name="currency" value="جنيه سوداني (SDG)" checked><span><b>الجنيه السوداني</b><small>SDG — دفع محلي</small></span></label><label><input type="radio" name="currency" value="دولار أمريكي (USD)"><span><b>الدولار الأمريكي</b><small>USD — دفع دولي</small></span></label></div>
+          <div class="payment-options" id="sdgMethods"><label><input type="radio" name="payment" value="كاش"><i data-lucide="banknote"></i><span><b>كاش</b><small>الدفع النقدي بالجنيه السوداني</small></span></label><label><input type="radio" name="payment" value="بنكك"><i data-lucide="smartphone"></i><span><b>بنكك</b><small>Bankak</small></span></label><label><input type="radio" name="payment" value="أوكاش"><i data-lucide="wallet"></i><span><b>أوكاش</b></span></label><label><input type="radio" name="payment" value="كاشي"><i data-lucide="wallet-cards"></i><span><b>كاشي</b></span></label><label><input type="radio" name="payment" value="فوري"><i data-lucide="zap"></i><span><b>فوري</b></span></label><label><input type="radio" name="payment" value="ساهل"><i data-lucide="circle-dollar-sign"></i><span><b>ساهل</b></span></label><label><input type="radio" name="payment" value="أمن"><i data-lucide="shield-check"></i><span><b>Aman Plus / أمن بلس</b></span></label><label><input type="radio" name="payment" value="بلس المشرق"><i data-lucide="landmark"></i><span><b>Mashreq / المشرق</b></span></label><label><input type="radio" name="payment" value="برافو"><i data-lucide="credit-card"></i><span><b>برافو</b></span></label><label><input type="radio" name="payment" value="وطني"><i data-lucide="building-2"></i><span><b>وطني</b></span></label><label><input type="radio" name="payment" value="زاخر"><i data-lucide="wallet"></i><span><b>زاخر</b></span></label><label><input type="radio" name="payment" value="البركة"><i data-lucide="landmark"></i><span><b>البركة</b></span></label><label><input type="radio" name="payment" value="الفرنسي"><i data-lucide="building"></i><span><b>الفرنسي</b></span></label><label><input type="radio" name="payment" value="بلدنا"><i data-lucide="wallet-cards"></i><span><b>بلدنا</b></span></label><label><input type="radio" name="payment" value="مصرفك"><i data-lucide="smartphone"></i><span><b>مصرفك</b></span></label><label><input type="radio" name="payment" value="رابح"><i data-lucide="circle-dollar-sign"></i><span><b>رابح</b></span></label></div>
+          <div class="payment-options" id="usdMethods" hidden><label><input type="radio" name="payment" value="Binance"><i data-lucide="bitcoin"></i><span><b>Binance</b><small>دفع بالدولار / العملات الرقمية حسب الاتفاق</small></span></label><label><input type="radio" name="payment" value="PayPal"><i data-lucide="globe"></i><span><b>PayPal</b></span></label><label><input type="radio" name="payment" value="Payoneer"><i data-lucide="credit-card"></i><span><b>Payoneer</b></span></label></div>
+          <p class="payment-note">تُرسل تفاصيل الحساب أو رقم التحويل بعد مراجعة طلب التسجيل والتواصل مع المركز.</p></div>
+          <div class="installment"><i data-lucide="calendar-check"></i><div><b>اختر عدد دفعات الدفع</b><p>تقسيم المبلغ إلى دفعات مبدئية، ويُعتمد جدولها النهائي بعد التنسيق مع إدارة المركز.</p><div class="installment-options"><label><input type="radio" name="installments" value="1" checked><span>دفعة واحدة</span></label><label><input type="radio" name="installments" value="2"><span>دفعتان</span></label><label><input type="radio" name="installments" value="3"><span>3 دفعات</span></label><label><input type="radio" name="installments" value="4"><span>4 دفعات</span></label></div><div id="installmentBreakdown" class="installment-breakdown"></div></div></div>
+          <div class="terms"><label><input type="checkbox" name="terms" required><span>أوافق على شروط التسجيل: يجب الاتفاق على خطة الدفع قبل بدء التدريب، <b>ولا يُسترد المبلغ بعد حضور أول محاضرة</b>. وأقر بأن أي خصم أو سعر نهائي يخضع لمراجعة إدارة المركز.</span></label></div>
+          <div class="privacy-note"><i data-lucide="shield-check"></i> لا يوجد خادم أو قاعدة بيانات. يمكن حفظ تقدمك مؤقتاً داخل جلسة هذا المتصفح لتجنب فقدان البيانات؛ لا تحفظ بيانات دفع أو كلمات مرور. يمكنك مسح البيانات من زر المسح أدناه.</div><div class="local-data-actions"><span id="autosaveStatus" aria-live="polite">الحفظ التلقائي للجلسة مفعّل</span><button type="button" id="clearLocalData" class="btn-secondary">مسح بيانات هذه الجلسة</button></div>
+        </section>
+
+        <div class="wizard-controls"><button type="button" class="btn-secondary" id="prevBtn" disabled><i data-lucide="arrow-right"></i> السابق</button><button type="button" class="btn-primary" id="nextBtn">التالي <i data-lucide="arrow-left"></i></button><button type="submit" class="btn-primary submit-btn" id="submitBtn" hidden>تجهيز الطلب والانتقال لصفحة الشكر <i data-lucide="check-circle"></i></button></div>
+      </form>
+      <section id="thankYouPage" class="thank-you-page" hidden aria-live="polite">
+        <div class="thank-icon"><i data-lucide="check-check"></i></div>
+        <span class="micro">REQUEST PREPARED / AWAITING YOUR ACTION</span>
+        <h2 data-ar="تم تجهيز طلب تسجيلك" data-en="Your enrollment request is ready">تم تجهيز طلب تسجيلك</h2>
+        <p data-ar="راجع الملخص ثم اختر طريقة الإرسال المناسبة. لم يتم إرسال أي شيء بعد، ولن يتم تأكيد التسجيل إلا بعد مراجعة المركز والتواصل معك." data-en="Review your summary and choose a delivery method. Nothing has been sent yet. Enrollment is confirmed only after the center reviews your request and contacts you.">راجع الملخص ثم اختر طريقة الإرسال المناسبة. لم يتم إرسال أي شيء بعد، ولن يتم تأكيد التسجيل إلا بعد مراجعة المركز والتواصل معك.</p>
+        <div class="thank-reference" id="thankReference"></div>
+        <div class="delivery-heading"><h3>اختر طريقة إرسال الطلب أو حفظ نسخته</h3><p>رسالة واتساب هي طريقة الإرسال الأساسية. أما PDF والصورة فهما لحفظ نسخة شخصية على جهازك فقط.</p></div>
+        <div class="delivery-grid">
+          <article class="delivery-card"><div class="delivery-icon"><i data-lucide="message-circle"></i></div><h4>رسالة نصية عبر واتساب</h4><p>يفتح واتساب برسالة جاهزة. راجع النص ثم اضغط «إرسال» بنفسك. قد لا تعمل الرسائل الطويلة جداً بسبب حدود الرابط.</p><button type="button" class="btn-primary" id="sendTextBtn">إرسال الطلب عبر واتساب</button><button type="button" class="btn-secondary" id="copyRequestTextBtn">نسخ نص الطلب</button></article>
+          <article class="delivery-card"><div class="delivery-icon"><i data-lucide="file-pdf"></i></div><h4>ملف PDF</h4><p>ينشئ نسخة PDF منسقة تُحفظ على جهازك للاحتفاظ بها أو طباعتها. هذا الخيار لا يفتح واتساب ولا يرسل الملف إلى المركز.</p><button type="button" class="btn-primary" id="sendPdfBtn">حفظ ملف PDF</button><a class="download-fallback" id="downloadPdfLink" hidden>تنزيل ملف PDF</a></article>
+          <article class="delivery-card"><div class="delivery-icon"><i data-lucide="image"></i></div><h4>صورة للطلب</h4><p>ينشئ صورة أنيقة لملخص التسجيل تُحفظ على جهازك فقط. لا يتم إرسال الصورة إلى المركز.</p><button type="button" class="btn-primary" id="sendImageBtn">حفظ صورة الطلب</button><a class="download-fallback" id="downloadImageLink" hidden>تنزيل صورة الطلب</a></article>
+        </div>
+        <div class="delivery-status" id="deliveryStatus" role="status" aria-live="polite">حالة الطلب: تم التجهيز محلياً — بانتظار اختيار طريقة الإرسال.</div>
+        <div class="delivery-privacy">خصوصيتك: يتم إنشاء الملفات داخل المتصفح ولا تُرفع إلى خادم من خلال هذا الموقع. لا يتم إرسال أي بيانات إلى المركز إلا عند اختيار رسالة واتساب والضغط على زر الإرسال داخل واتساب.</div>
+        <p class="thank-note" data-ar="هذا طلب مبدئي. فتح واتساب أو حفظ PDF أو صورة لا يعني أن المركز استلم الطلب. أرسل رسالة واتساب بنفسك، وانتظر مراجعة الإدارة وتأكيدها." data-en="This is a preliminary request. Opening WhatsApp or saving a PDF or image does not mean the center received it. Send the WhatsApp message yourself and wait for the center to review and confirm.">هذا طلب مبدئي. فتح واتساب أو حفظ PDF أو صورة لا يعني أن المركز استلم الطلب. أرسل رسالة واتساب بنفسك، وانتظر مراجعة الإدارة وتأكيدها.</p>
+        <div class="thank-actions"><button type="button" class="btn-secondary" id="editRequestBtn">العودة لتعديل الطلب</button><button type="button" class="btn-secondary" id="backToHome">العودة إلى الصفحة الرئيسية</button></div>
+      </section>
+    </section>
+    <section class="faq-shell" aria-label="أسئلة شائعة"><div class="micro">HELP / FAQ</div><h2>أسئلة سريعة</h2>
+      <details><summary>هل التسجيل يعني أن مقعدي تأكد؟</summary><p>لا. التسجيل طلب مبدئي، ويصبح مؤكداً بعد مراجعة المركز والتواصل معك.</p></details>
+      <details><summary>هل تظهر بيانات الحسابات أو أرقام التحويل هنا؟</summary><p>لا. تختار وسيلة الدفع فقط، ويرسل المركز تفاصيل الدفع بعد مراجعة الطلب.</p></details>
+      <details><summary>هل تحفظ الصفحة بياناتي على الإنترنت؟</summary><p>لا يوجد خادم خلفي أو قاعدة بيانات. يمكن تخزين تقدمك مؤقتاً في sessionStorage داخل تبويب المتصفح الحالي، ويمكن مسحه من النموذج. لا تُرفع الملفات المنشأة من الموقع إلى خادم.</p></details>
+      <details><summary>هل كود الخصم آمن وسري؟</summary><p>لا. التحقق داخل صفحة ثابتة قابل للتعديل ولا يضمن صلاحية الكود أو استخدامه مرة واحدة. السعر النهائي والخصم يعتمدهما المركز يدوياً.</p></details><details><summary>هل يرسل الموقع الطلب تلقائياً؟</summary><p>لا. رسالة واتساب هي الخيار الوحيد لإرسال الطلب إلى المركز، ويجب أن تضغط إرسال بنفسك. PDF والصورة للحفظ الشخصي فقط ولا يتم إرسالهما إلى المركز. لا يستطيع الموقع التحقق من استلام المركز للطلب.</p></details>
+    </section>
+    <section class="developer-contact"><div class="micro">DEVELOPER / CONTACT</div><h2>تواصل مع المطور</h2><p>أسئلة تقنية أو ملاحظات حول تجربة الموقع؟ اختر موضوعاً جاهزاً لفتح دردشة واتساب.</p><div class="chat-presets"><button data-chat="أريد الاستفسار عن الموقع وطريقة التسجيل">استفسار عن الموقع</button><button data-chat="لدي اقتراح تطوير أو تحسين للموقع">اقتراح تطوير</button><button data-chat="أواجه مشكلة تقنية وأحتاج المساعدة">مساعدة تقنية</button><button data-chat="أريد التواصل مع المطور بخصوص مشروع">مناقشة مشروع</button></div><div class="developer-links"><a href="mailto:space0toon@gmail.com">✉ space0toon@gmail.com</a><a href="https://wa.me/249923915072" target="_blank" rel="noopener">☏ واتساب المطور: +249923915072</a></div></section>
+    <section class="terminal-footer"><span>root@alharith:~$</span> Your future is a skill you build. <b>_</b><small>© مركز الحارث للتدريب</small></section>
+  </main>
+
+  <div class="modal-backdrop" id="developerModal" aria-hidden="true"><div class="developer-modal"><button class="modal-close" id="developerClose"><i data-lucide="x"></i></button><div class="dev-avatar"><img src="developer-avatar.svg" alt="Magellan Hacker Avatar"><span class="online-dot"></span></div><div class="micro">DEVELOPER ACCESS / MAGELLAN</div><h2>مرحباً <span id="devUser">أيها المتدرب</span>، لنراجع ما أدخلته!</h2><p class="dev-disclaimer">بالطبع… كل ما أعرفه هو ما أدخلته بنفسك في هذا النموذج 😎 لا وصول لملفاتك أو جهازك أو بياناتك خارج الصفحة.</p><div class="dev-terminal" id="devMessage"><span>$ whoami</span><br>Magellan — Developer & Cyber Enthusiast<br><span>$ scan --profile</span><br>أكمل نموذج التسجيل أولاً لأعرض لك ملخصاً لطيفاً من بياناتك.</div><div class="dev-signature">MAGELLAN <span>//</span> BUILD • BREAK • SECURE</div></div></div>
+  <script src="script.js"></script>
+<script>if("serviceWorker" in navigator && location.protocol.startsWith("http")){navigator.serviceWorker.register("sw.js").catch(()=>{});}</script>
+</body>
+</html>
