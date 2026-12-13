@@ -1,0 +1,20 @@
+{
+  "name": "Al Harith Training Center",
+  "short_name": "Al Harith",
+  "description": "نموذج التسجيل التفاعلي لدورات الأمن السيبراني",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#030906",
+  "theme_color": "#030906",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
